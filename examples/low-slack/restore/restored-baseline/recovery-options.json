@@ -1,0 +1,8 @@
+{
+  "options": [
+    {
+      "id": "parallel-validation",
+      "rollback_slack_seconds": -180
+    }
+  ]
+}

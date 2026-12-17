@@ -1,0 +1,8 @@
+{
+  "status": "restore_ready",
+  "promotion_receipt_sha256": "fcc393dd39d021d6fab0786bfe29cfb2291e71d4ce8530db4daa27efbe2dc872",
+  "archived_baseline_sha256": "ce611a657a8b02a306881b6d808a85179779bfbacc520f10b1d4bdd2d361b9ff",
+  "active_baseline_sha256": "efa2cb87c34b256b264feac30a4632400762c5dd890a17e346110bb8121a6a0d",
+  "restored_report_count": 3,
+  "mismatches": []
+}

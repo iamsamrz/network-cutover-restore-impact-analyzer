@@ -1,0 +1,12 @@
+{
+  "open_items": [
+    {
+      "check": "Site A routing neighbor",
+      "status": "pending"
+    },
+    {
+      "check": "Site B optics",
+      "status": "pending"
+    }
+  ]
+}
