@@ -32,4 +32,13 @@ Choose a new output directory for each run. All three verdicts write an operator
 
 Run local tests with `python3 -m unittest discover -s tests -v`. The Actions demo regenerates the promotion and restore with pinned releases of the upstream tools.
 
+CI enforces 95% combined line and branch coverage for the analyzer. To run the gate locally with Python 3.14:
+
+```bash
+python -m pip install coverage==7.15.4
+python -m coverage run --branch --source=analyzer -m unittest discover -s tests -v
+python -m coverage json -o coverage.json
+python -c 'import json; raise SystemExit(json.load(open("coverage.json"))["totals"]["percent_covered"] < 95)'
+```
+
 [Changelog](CHANGELOG.md)
