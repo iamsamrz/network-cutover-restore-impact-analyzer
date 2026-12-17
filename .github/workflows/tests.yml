@@ -43,7 +43,12 @@ jobs:
           path: coverage.json
           if-no-files-found: error
       - name: Enforce 95% coverage minimum
-        run: python -m coverage report -m --fail-under=95
+        run: |
+          python -m coverage report -m --precision=2
+          jq -e '.totals.percent_covered >= 95' coverage.json >/dev/null || {
+            echo "::error::Coverage is $(jq -r .totals.percent_covered coverage.json)%, below the 95% minimum."
+            exit 1
+          }
 
   two-site-demo:
     runs-on: ubuntu-24.04
